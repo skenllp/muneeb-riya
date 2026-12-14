@@ -1,0 +1,37 @@
+rules_version = '2';
+
+// Muneeb & Riya wedding invitation – Firestore security rules
+// Publish in: Firebase console > Firestore Database > Rules  (or: firebase deploy --only firestore:rules)
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /muneeb_riya_wishes/{wishId} {
+      // Anyone with the invitation link can read the wishes wall (max 100 per query).
+      allow get: if true;
+      allow list: if request.query.limit <= 100;
+
+      // Anyone can add ONE new wish, and only with exactly these fields:
+      //   name: string, 1–60 chars | msg: string, 1–400 chars | t: server timestamp
+      // The document id is a hash of name+wish, so an identical wish cannot be stored twice.
+      allow create: if wishId.matches('[0-9a-f]{16,64}')
+        && request.resource.data.keys().hasOnly(['name', 'msg', 't'])
+        && request.resource.data.keys().hasAll(['name', 'msg', 't'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 1
+        && request.resource.data.name.size() <= 60
+        && request.resource.data.msg is string
+        && request.resource.data.msg.size() >= 1
+        && request.resource.data.msg.size() <= 400
+        && request.resource.data.t == request.time;
+
+      // Wishes can never be edited or deleted from the website.
+      // (Moderate / delete from the Firebase console, which bypasses these rules.)
+      allow update, delete: if false;
+    }
+
+    // Everything else is locked.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
