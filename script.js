@@ -100,6 +100,7 @@ var FIREBASE_VERSION = "10.14.1";
   var wl=document.getElementById("wl"), form=document.getElementById("wform"),
       nIn=document.getElementById("wn"), mIn=document.getElementById("wm"),
       sendBtn=document.getElementById("wsend"), st=document.getElementById("wstatus");
+  if(!form) return; /* wishes box commented out in index.html */
   var MAX_NAME=60, MAX_MSG=400, LAST_KEY="mr_last_wish";
   var store=null, fb=null, wishes=[], statusTimer=null, sending=false, listenState="idle";
 

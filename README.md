@@ -20,7 +20,7 @@ A single-page, mobile-first wedding invitation (plain HTML, CSS and vanilla Java
 ## Before you publish – checklist
 
 1. **Firebase** – follow `FIREBASE_SETUP.md` and fill in `firebase-config.js`. Until then the wishes box says it is not connected (it never fakes a send).
-2. **Domain** – replace `YOUR-DOMAIN.vercel.app` with your final domain in `index.html` (canonical, `og:url`, `og:image`, `twitter:url`, `twitter:image`):
+2. **Domain** – set your final domain (currently `muneeb-riya.vercel.app`) in `index.html` (canonical, `og:url`, `og:image`, `twitter:url`, `twitter:image`):
    ```bash
    sed -i 's/YOUR-DOMAIN.vercel.app/muneeb-riya.vercel.app/g' index.html
    ```
