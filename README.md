@@ -26,15 +26,15 @@ A single-page, mobile-first wedding invitation (plain HTML, CSS and vanilla Java
    ```
    WhatsApp needs absolute URLs, so the preview image will not show until this is done.
 3. **Photos** – drop in the real images (table below). All current photos are neutral placeholders.
-4. **Music** – replace `assets/audio.mp3` with a track you have the rights to use (the bundled one came with the old template).
+4. **Music** – `assets/audio.mp3` is your chosen song (about 57 seconds, loops).
 5. **Venue map** – replace `assets/map.png` with the real venue photo or map. The Google Maps link is a temporary search URL: change `VENUE_URL` in `script.js` (and the three `href`s in `index.html`, used if JavaScript is off) when you have the exact share link.
 
 ## Assets (replace in place – no code changes needed)
 
 | File | Used for | Current state | Suggested size |
 |---|---|---|---|
-| `cover.jpg` | Envelope background | Original plain envelope (no names) | 820 × 1230 |
-| `hero-bg.jpg` | Hero background | Neutral dark-green texture | 960 × 1280 portrait |
+| `cover.jpg` | Envelope background | Original envelope, recoloured burgundy (no names) | 820 × 1230 |
+| `hero-bg.jpg` | Hero background | Neutral dark-burgundy texture | 960 × 1280 portrait |
 | `couple.jpg` | Framed photo (invitation) and footer background | Placeholder | 720 × 720 square |
 | `gallery.jpg` | Polaroid in Gallery | Placeholder | ~760 × 800 |
 | `map.png` | Venue frame (shown square, cropped to fit) | Placeholder map | 1000 × 1000 |
