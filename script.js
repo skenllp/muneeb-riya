@@ -3,10 +3,10 @@ var GROOM = "Muneeb K K";
 var BRIDE = "Riya N P";
 var GROOM_SHORT = "Muneeb";
 var BRIDE_SHORT = "Riya";
-var WEDDING = "2027-01-02T12:30:00+05:30";           /* countdown target (IST) */
+var WEDDING = "2027-01-02T11:00:00+05:30";           /* countdown target (IST) */
 var DATE_TEXT = "";
 var CAL_YEAR = 2027, CAL_MONTH = 1, CAL_DAY = 2;      /* calendar: January 2027, highlight the 2nd */
-var CAL_START_UTC = "20270102T070000Z";               /* 12:30 PM IST */
+var CAL_START_UTC = "20270102T053000Z";               /* 11:00 AM IST */
 var CAL_END_UTC   = "20270102T093000Z";               /* 03:00 PM IST */
 var CAL_TITLE = "Wedding – Muneeb & Riya";
 var VENUE_NAME = "Olive Auditorium";
@@ -80,7 +80,7 @@ var FIREBASE_VERSION = "10.14.1";
     fades.forEach(function(e){io.observe(e)});
   } else { fades.forEach(function(e){e.classList.add("in")}) }
 
-  /* ---------- calendar, add-to-calendar, second countdown ---------- */
+  /* ---------- calendar, add-to-calendar ---------- */
   (function(){
     var g=document.getElementById("calg"),H="";
     var MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"];
@@ -91,9 +91,6 @@ var FIREBASE_VERSION = "10.14.1";
     g.innerHTML=H;
     var ch=document.getElementById("calh"); if(ch) ch.textContent=MONTHS[CAL_MONTH-1]+" "+CAL_YEAR;
     document.getElementById("addcal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(CAL_TITLE)+"&dates="+CAL_START_UTC+"/"+CAL_END_UTC+"&location="+encodeURIComponent(VENUE_LOCATION);
-    var c2=document.getElementById("cd2");
-    function t2(){var d=remaining();c2.innerHTML=Math.floor(d/864e5)+" days "+Math.floor(d/36e5)%24+" hours "+Math.floor(d/6e4)%60+" min <span class=\"sec\">"+Math.floor(d/1e3)%60+" sec</span>"}
-    t2();setInterval(t2,1000);
   })();
 
   /* ---------- wishes box (Firebase Firestore) ---------- */

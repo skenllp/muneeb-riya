@@ -20,7 +20,7 @@ background:#6b2233 url("assets/cover.jpg") center 55%/cover no-repeat}
 #env.open .flap{transform:rotateX(180deg)}
 #env.open{transform:translateY(-100%);opacity:0;pointer-events:none}
 /* hero */
-.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(rgba(36,10,16,.58),rgba(36,10,16,.74)),url("assets/hero-bg.jpg") center/cover no-repeat}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(rgba(36,10,16,.35),rgba(36,10,16,.55)),url("assets/hero-bg.jpg") center/cover no-repeat}
 .heart{width:min(86vw,380px);filter:drop-shadow(0 8px 16px #0006)}
 .hero .meta{margin-top:22px;color:var(--beige)}
 /* photo */
@@ -86,10 +86,6 @@ footer{background:linear-gradient(rgba(36,10,16,.62),rgba(36,10,16,.82)),url("as
 .fbox h4{font-family:'Pinyon Script',cursive;font-weight:400;font-size:2.1rem;color:var(--brown2)}
 .fbox .ln{width:60px;height:1px;background:var(--gold);margin:8px auto 14px}
 .fbox p{font-size:1.05rem;line-height:1.5;margin:10px 0;font-style:italic}
-/* gallery */
-.gal{background:var(--beige);color:var(--ink);padding:56px 26px}
-.pol{width:min(82%,320px);margin:20px auto 0;padding:12px 12px 42px;background:#faf8f0;box-shadow:0 10px 24px #2e121833,0 0 0 1px #cdbb8f;transform:rotate(-2deg)}
-.pol img{width:100%;height:auto;display:block}
 .rsvp{border-top:1px solid var(--gold)}
 /* dress */
 .dress h3{font-size:1.35rem;letter-spacing:.12em;color:var(--brown);font-weight:600}
@@ -97,7 +93,7 @@ footer{background:linear-gradient(rgba(36,10,16,.62),rgba(36,10,16,.82)),url("as
 .sw div{width:84px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
 .sw i{display:block;width:54px;height:54px;border-radius:50%;margin:0 auto 8px;border:1px solid #cdbb8f88;box-shadow:0 3px 8px #2e121822}
 
-.famsec{background:var(--brown);color:var(--ivory);max-width:none}
+.famsec{background:var(--brown);color:var(--ivory);max-width:none;border-top:1px solid var(--gold)}
 .famsec>*{max-width:480px;margin-left:auto;margin-right:auto}
 
 /* guestbook */
@@ -132,6 +128,21 @@ footer h2{font-size:2.3rem}
 .fbox h4{font-size:1.7rem}
 .info h3,.dress h3,.wcard h3{font-family:var(--head);font-style:normal;font-weight:600;letter-spacing:.14em}
 
+/* names upright */
+#env h1,.hero h1.script,.fbox h4,footer h2{font-style:normal}
+
+/* numbers */
+:root{--num:'Cinzel','Playfair Display',Georgia,serif}
+.num,.when .m,.when .d,.cd b,.cal .g,.cal h4{font-family:var(--num);font-variant-numeric:lining-nums tabular-nums}
+.cal h4{font-style:normal;font-weight:600}
+.cal .g{font-size:.9rem;font-weight:500}
+.hero .meta{line-height:1.9}
+.hdate,.htime{display:inline-block;color:var(--gold);font-weight:700;letter-spacing:.04em}
+.hdate{font-size:1.35em}
+.htime{font-size:1.25em}
+
+.hero{text-shadow:0 2px 10px #000c}
+
 /* map card link */
 .ov{overflow:hidden}.ov a{display:block;width:100%;height:100%}
 .ven a{color:inherit;text-decoration:none;border-bottom:1px solid var(--gold)}
@@ -154,3 +165,6 @@ footer h2{font-size:2.3rem}
 .music.off .i-pause{display:none}
 .music.off .i-play{display:block}
 .music[hidden]{display:none}
+
+/* countdown below the calendar */
+.info h2.script{margin-top:48px}
