@@ -132,7 +132,7 @@ footer h2{font-size:2.3rem}
 #env h1,.hero h1.script,.fbox h4,footer h2{font-style:normal}
 
 /* numbers */
-:root{--num:'Cinzel','Playfair Display',Georgia,serif}
+:root{--num:'Lora','Playfair Display',Georgia,serif}
 .num,.when .m,.when .d,.cd b,.cal .g,.cal h4{font-family:var(--num);font-variant-numeric:lining-nums tabular-nums}
 .cal h4{font-style:normal;font-weight:600}
 .cal .g{font-size:.9rem;font-weight:500}
@@ -168,3 +168,12 @@ footer h2{font-size:2.3rem}
 
 /* countdown below the calendar */
 .info h2.script{margin-top:48px}
+
+/* hero scroll arrow */
+.hero{position:relative}
+.down{position:absolute;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));margin-left:-23px;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:#4a152099;color:var(--gold);display:grid;place-items:center;animation:bob 1.8s ease-in-out infinite}
+.down svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes bob{50%{transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){.down{animation:none}}
+
+.hdate,.htime{font-variant-numeric:lining-nums;word-spacing:-.05em}
