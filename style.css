@@ -176,6 +176,9 @@ footer h2{font-size:2.3rem}
 
 /* hero scroll arrow */
 .hero{position:relative}
+/* show the whole hero picture (853x1844) with no cropping on any screen */
+.hero{width:100%;aspect-ratio:853/1844;min-height:0;padding:0;background-size:100% 100%}
+@media (min-width:521px){.hero{width:min(520px, calc(100svh * 853 / 1844))}}
 .down{position:absolute;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));margin-left:-23px;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:#4a152099;color:var(--gold);display:grid;place-items:center;animation:bob 1.8s ease-in-out infinite}
 .down svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 @keyframes bob{50%{transform:translateY(8px)}}
