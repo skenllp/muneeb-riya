@@ -20,7 +20,7 @@ background:#6b2233 url("assets/cover.jpg") center 55%/cover no-repeat}
 #env.open .flap{transform:rotateX(180deg)}
 #env.open{transform:translateY(-100%);opacity:0;pointer-events:none}
 /* hero */
-.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:17svh 26px 24px;background:url("assets/hero-bg.png") center/cover no-repeat}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:17svh 26px 24px;background:url("assets/hero-bg.png?v=3") center/cover no-repeat}
 .hero-names{text-shadow:0 2px 10px #240a10aa}
 .hero-names h1{font-size:clamp(2.3rem,10vw,3.3rem);line-height:1.15;margin:0}
 .hero-names .amp{font-size:1.7rem;font-family:var(--head);margin:6px 0;color:var(--beige)}
